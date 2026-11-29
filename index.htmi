@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaik Zuberia | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7fc;
+            color: #222;
+            line-height: 1.7;
+        }
+
+        nav {
+            background: #111827;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav h2 {
+            color: white;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 8px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #60a5fa;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #111827, #334e85);
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 43px;
+            margin-bottom: 12px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #60a5fa;
+            color: #111827;
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            max-width: 950px;
+            margin: 35px auto;
+            padding: 35px;
+            background: white;
+            border-radius: 14px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+        }
+
+        section h2 {
+            color: #244477;
+            margin-bottom: 18px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skills span {
+            background: #e8efff;
+            color: #244477;
+            padding: 10px 18px;
+            border-radius: 20px;
+        }
+
+        .project {
+            background: #f4f6fb;
+            padding: 18px;
+            margin: 12px 0;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #111827;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+
+        @media(max-width: 600px) {
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 10px;
+            }
+
+            section {
+                margin: 20px 12px;
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2>Zuberia.</h2>
+        <div>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <h1>Hi, I'm Shaik Zuberia</h1>
+        <p>B.Tech CSE-AIML Student | Aspiring Developer</p>
+        <p>Learning Today, Building Tomorrow.</p>
+        <a href="#about" class="btn">Explore My Portfolio</a>
+    </div>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            Hello! I am Shaik Zuberia, a first-year B.Tech
+            Computer Science and Engineering student
+            specializing in Artificial Intelligence and
+            Machine Learning.
+        </p>
+        <p>
+            I am passionate about technology, programming,
+            artificial intelligence and learning new skills.
+            My goal is to develop creative solutions and
+            build useful projects.
+        </p>
+    </section>
+
+    <section id="education">
+        <h2>My Education</h2>
+        <h3>B.Tech – CSE (Artificial Intelligence and Machine Learning)</h3>
+        <p>First Year Student</p>
+        <p>Currently learning programming and computer science fundamentals.</p>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+        <div class="skills">
+            <span>Python</span>
+            <span>Basic Programming</span>
+            <span>Problem Solving</span>
+            <span>Communication</span>
+            <span>Teamwork</span>
+            <span>Learning AI & ML</span>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="project">
+            <h3>Python Beginner Programs</h3>
+            <p>
+                Practicing Python through basic programs,
+                calculations, loops and patterns.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Student Portfolio Website</h3>
+            <p>
+                My personal portfolio website created using
+                HTML and CSS and published using GitHub Pages.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Upcoming Projects</h3>
+            <p>More interesting projects coming soon!</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p><b>Name:</b> Shaik Zuberia</p>
+        <p><b>GitHub:</b>
+            <a href="https://github.com/YOUR-USERNAME">
+                Visit My GitHub
+            </a>
+        </p>
+        <p><b>Email:</b> Add your email address here</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Shaik Zuberia | Personal Portfolio</p>
+        <p>Designed with passion and creativity.</p>
+    </footer>
+
+</body>
+</html>
